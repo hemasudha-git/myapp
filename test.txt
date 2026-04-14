@@ -2,4 +2,4 @@ hello devops
 learning linux
 devops is powerful
 welcome back
-branch1 has been created now newly
+branch2 has been created now newly
